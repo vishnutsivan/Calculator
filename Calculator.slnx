@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Calculator.Service.Tests/Calculator.Service.Tests.csproj" Id="08af99f1-a0f1-4f99-8d57-6dfa43a58de3" />
+  </Folder>
+  <Project Path="calculator.client/calculator.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Calculator.Domain/Calculator.Domain.csproj" />
+  <Project Path="Calculator.Server/Calculator.Server.csproj" />
+  <Project Path="Calculator.Service/Calculator.Service.csproj" />
+</Solution>
